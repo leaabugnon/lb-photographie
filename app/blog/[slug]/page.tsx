@@ -63,6 +63,15 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
                 <h2 style={{ fontFamily: "var(--font-display)", fontSize: "1.35rem", fontWeight: 400, lineHeight: 1.3, margin: "2.5rem 0 1rem" }}>{block.h}</h2>
               )}
               <p style={{ fontSize: "15px", color: "var(--text-mid)", lineHeight: 1.85, marginBottom: "1.25rem" }}>{block.text}</p>
+              {block.media && (
+                <div style={{ display: "grid", gap: "1rem", margin: "0.5rem 0 1.75rem" }}>
+                  {block.media.map(m => m.video ? (
+                    <video key={m.src} src={m.src} poster={m.poster} controls playsInline preload="metadata" style={{ width: "100%", maxHeight: "80vh", background: "#000", display: "block" }} />
+                  ) : (
+                    <img key={m.src} src={m.src} alt={m.alt || ""} loading="lazy" style={{ width: "100%", height: "auto", display: "block" }} />
+                  ))}
+                </div>
+              )}
               {block.links && (
                 <p style={{ marginBottom: "1.5rem" }}>
                   {block.links.map(l => (
