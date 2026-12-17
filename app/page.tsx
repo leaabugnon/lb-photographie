@@ -7,7 +7,7 @@ type Tile = { src: string; label: string; cat: string; flex: number; wide?: bool
 // Mosaïque éditoriale : chaque ligne a sa propre répartition des largeurs.
 const rows: Tile[][] = [
   [
-    { src: "/photos/evenement-csio-3.webp", label: "Sports équestres", cat: "Sports équestres", flex: 7, wide: true, alt: "Cavalière en concours de saut d'obstacles" },
+    { src: "/photos/chi-geneve-2026-01.webp", label: "Sports équestres", cat: "Sports équestres", flex: 7, wide: true, alt: "Cavalier en concours de saut d'obstacles au CHI de Genève" },
     { src: "/photos/equestre-contrejour.webp", label: "Chevaux", cat: "Chevaux", flex: 5, alt: "Cavalière et cheval au coucher du soleil" },
   ],
   [
